@@ -37,3 +37,25 @@ let start2 = performance.now();
 let result2 = hasDuplicate([1,2,3,2])
 let end2 = performance.now();
 console.log("Result without Map: ", result2, " Time taken: ", (end2 - start2), "ms");
+
+
+
+let map = new Map();
+
+map.set("name", "Dennis");
+map.set("name", "Peter");
+map.set("age", 42);
+
+console.log(map.get("name"));
+
+console.log(map.has("age"));
+
+/*map.delete("age");*/
+
+/*map.clear();*/
+
+for(let key of map.keys()) {
+  console.log(key)
+}
+
+console.log([...map])
